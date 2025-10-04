@@ -1,0 +1,134 @@
+Sub CreateNetworkSecurityPresentation()
+    Dim pptApp As PowerPoint.Application
+    Dim pptPres As PowerPoint.Presentation
+    Dim sld As PowerPoint.Slide
+    Dim shp As PowerPoint.Shape
+    
+    ' Create new PowerPoint application and presentation
+    Set pptApp = CreateObject("PowerPoint.Application")
+    pptApp.Visible = True
+    Set pptPres = pptApp.Presentations.Add
+    
+    ' Apply a minimal theme
+    pptPres.SlideMaster.Background.Fill.ForeColor.RGB = RGB(255, 255, 255) ' White background
+    pptPres.SlideMaster.Background.Fill.Solid
+    
+    ' Slide 1: Title Slide
+    Set sld = pptPres.Slides.Add(1, ppLayoutText)
+    Set shp = sld.Shapes.Title
+    shp.TextFrame.TextRange.Text = "Network Security Maintenance and Detection"
+    shp.TextFrame.TextRange.Font.Size = 36
+    shp.TextFrame.TextRange.Font.Color.RGB = RGB(0, 0, 0)
+    
+    Set shp = sld.Shapes.Item(2)
+    shp.TextFrame.TextRange.Text = "Using Diversified Features and Knowledge Graphs"
+    shp.TextFrame.TextRange.Font.Size = 24
+    shp.TextFrame.TextRange.Font.Color.RGB = RGB(0, 0, 0)
+    
+    ' Slide 2: Why Network Security Matters
+    Set sld = pptPres.Slides.Add(2, ppLayoutText)
+    Set shp = sld.Shapes.Title
+    shp.TextFrame.TextRange.Text = "Why Network Security Matters"
+    shp.TextFrame.TextRange.Font.Size = 28
+    Set shp = sld.Shapes.Item(2)
+    shp.TextFrame.TextRange.Text = "• Modern networks are large and complex" & vbNewLine & _
+                                   "• Rising cyber threats: zero-day exploits, multi-stage attacks" & vbNewLine & _
+                                   "• Traditional systems struggle with new threats"
+    shp.TextFrame.TextRange.Font.Size = 20
+    
+    ' Slide 3: Current Challenges
+    Set sld = pptPres.Slides.Add(3, ppLayoutText)
+    Set shp = sld.Shapes.Title
+    shp.TextFrame.TextRange.Text = "Current Challenges"
+    shp.TextFrame.TextRange.Font.Size = 28
+    Set shp = sld.Shapes.Item(2)
+    shp.TextFrame.TextRange.Text = "• Huge volumes of diverse network data" & vbNewLine & _
+                                   "• Traditional methods miss evolving attacks" & vbNewLine & _
+                                   "• Lack of connection between network events"
+    shp.TextFrame.TextRange.Font.Size = 20
+    
+    ' Slide 4: Problem Statement
+    Set sld = pptPres.Slides.Add(4, ppLayoutText)
+    Set shp = sld.Shapes.Title
+    shp.TextFrame.TextRange.Text = "Problem Statement"
+    shp.TextFrame.TextRange.Font.Size = 28
+    Set shp = sld.Shapes.Item(2)
+    shp.TextFrame.TextRange.Text = "• Difficulty detecting new and complex threats" & vbNewLine & _
+                                   "• Isolated tools fail to connect events" & vbNewLine & _
+                                   "• Need to track attack paths and maintain security"
+    shp.TextFrame.TextRange.Font.Size = 20
+    
+    ' Slide 5: Our Approach
+    Set sld = pptPres.Slides.Add(5, ppLayoutText)
+    Set shp = sld.Shapes.Title
+    shp.TextFrame.TextRange.Text = "Our Approach"
+    shp.TextFrame.TextRange.Font.Size = 28
+    Set shp = sld.Shapes.Item(2)
+    shp.TextFrame.TextRange.Text = "• Combine diversified features and knowledge graphs" & vbNewLine & _
+                                   "• Features: network traffic, logs, user behaviors" & vbNewLine & _
+                                   "• Knowledge graphs: link entities for better detection"
+    shp.TextFrame.TextRange.Font.Size = 20
+    
+    ' Slide 6: Objectives
+    Set sld = pptPres.Slides.Add(6, ppLayoutText)
+    Set shp = sld.Shapes.Title
+    shp.TextFrame.TextRange.Text = "Objectives"
+    shp.TextFrame.TextRange.Font.Size = 28
+    Set shp = sld.Shapes.Item(2)
+    shp.TextFrame.TextRange.Text = "• Improve detection accuracy" & vbNewLine & _
+                                   "• Monitor networks with context" & vbNewLine & _
+                                   "• Reduce false alerts, speed up responses" & vbNewLine & _
+                                   "• Predict and prevent attacks"
+    shp.TextFrame.TextRange.Font.Size = 20
+    
+    ' Slide 7: Methodology - Data and Features
+    Set sld = pptPres.Slides.Add(7, ppLayoutText)
+    Set shp = sld.Shapes.Title
+    shp.TextFrame.TextRange.Text = "How It Works: Data and Features"
+    shp.TextFrame.TextRange.Font.Size = 28
+    Set shp = sld.Shapes.Item(2)
+    shp.TextFrame.TextRange.Text = "• Collect data: traffic, logs, user activities" & vbNewLine & _
+                                   "• Extract features: statistical, behavioral" & vbNewLine & _
+                                   "• Normalize and select key indicators"
+    shp.TextFrame.TextRange.Font.Size = 20
+    
+    ' Slide 8: Methodology - Knowledge Graph
+    Set sld = pptPres.Slides.Add(8, ppLayoutText)
+    Set shp = sld.Shapes.Title
+    shp.TextFrame.TextRange.Text = "How It Works: Knowledge Graph"
+    shp.TextFrame.TextRange.Font.Size = 28
+    Set shp = sld.Shapes.Item(2)
+    shp.TextFrame.TextRange.Text = "• Build graph of entities (IPs, devices)" & vbNewLine & _
+                                   "• Model relationships: vulnerabilities, attacks" & vbNewLine & _
+                                   "• Use reasoning to detect anomalies"
+    shp.TextFrame.TextRange.Font.Size = 20
+    
+    ' Slide 9: Expected Benefits
+    Set sld = pptPres.Slides.Add(9, ppLayoutText)
+    Set shp = sld.Shapes.Title
+    shp.TextFrame.TextRange.Text = "Expected Benefits"
+    shp.TextFrame.TextRange.Font.Size = 28
+    Set shp = sld.Shapes.Item(2)
+    shp.TextFrame.TextRange.Text = "• Higher threat detection accuracy" & vbNewLine & _
+                                   "• Clear view of attack paths" & vbNewLine & _
+                                   "• Fewer false alerts, faster responses" & vbNewLine & _
+                                   "• Proactive defense against threats"
+    shp.TextFrame.TextRange.Font.Size = 20
+    
+    ' Slide 10: Conclusion
+    Set sld = pptPres.Slides.Add(10, ppLayoutText)
+    Set shp = sld.Shapes.Title
+    shp.TextFrame.TextRange.Text = "Conclusion"
+    shp.TextFrame.TextRange.Font.Size = 28
+    Set shp = sld.Shapes.Item(2)
+    shp.TextFrame.TextRange.Text = "• Modern threats need advanced solutions" & vbNewLine & _
+                                   "• Features + graphs = smarter security" & vbNewLine & _
+                                   "• Enables proactive, scalable protection"
+    shp.TextFrame.TextRange.Font.Size = 20
+    
+    ' Clean up
+    Set sld = Nothing
+    Set shp = Nothing
+    Set pptPres = Nothing
+    Set pptApp = Nothing
+End Sub
